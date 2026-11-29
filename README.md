@@ -47,7 +47,7 @@
         role-based functionality and volunteer shift booking.
       </p>
       <p align="center">
-        <strong>PHP · Twig · MySQL · Docker</strong>
+        <strong>HTML · PHP · Twig · MySQL</strong>
       </p>
       <p align="center">
         <a href="https://github.com/MichaelRFaria/PHP-Food-Bank-Website">View Repository →</a>
