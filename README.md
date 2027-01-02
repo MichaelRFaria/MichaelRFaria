@@ -1,7 +1,9 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">CommitQuest</h3>
+      <a href="https://github.com/MichaelRFaria/CommitQuest">
+              <h3 align="center">CommitQuest</h3>
+            </a>
       <a href="https://github.com/MichaelRFaria/CommitQuest">
         <img src="./assets/commitquest.png" width="100%" alt="CommitQuest screenshot">
       </a>
@@ -17,7 +19,9 @@
       </p>
     </td>
     <td width="50%" valign="top">
+            <a href="https://github.com/MichaelRFaria/Trading-Dashboard">
       <h3 align="center">Trading Dashboard</h3>
+            </a>
       <a href="https://github.com/MichaelRFaria/Trading-Dashboard">
         <img src="./assets/tradingdashboard.png" width="100%" alt="Trading Dashboard screenshot">
       </a>
@@ -36,7 +40,9 @@
 
   <tr>
     <td width="50%" valign="top">
+            <a href="https://github.com/MichaelRFaria/PHP-Food-Bank-Website">
       <h3 align="center">Community Table Food Bank</h3>
+            </a>
       <a href="https://github.com/MichaelRFaria/PHP-Food-Bank-Website">
         <img src="./assets/communityfoodbank.png" width="100%" alt="Community Table Food Bank website screenshot">
       </a>
@@ -52,7 +58,9 @@
       </p>
     </td>
     <td width="50%" valign="top">
+            <a href="https://github.com/MichaelRFaria/Task-Manager-App">
       <h3 align="center">Task Manager App</h3>
+            </a>
       <a href="https://github.com/MichaelRFaria/Task-Manager-App">
         <img src="./assets/taskmanagerapp.png" width="100%" alt="Task Manager screenshot">
       </a>
